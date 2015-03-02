@@ -1,4 +1,5 @@
 Welcome to the cs3240-s15-team21 wiki!
+Link to other wiki page:[Eliza's Wiki page](https://github.com/sabbate/cs3240-s15-team21/wiki/Eliza-first-wiki-page)
 
 Sam Abbate:
 sja4cm
